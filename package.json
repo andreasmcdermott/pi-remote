@@ -2,6 +2,7 @@
   "name": "pi-remote",
   "version": "0.1.0",
   "description": "Mobile-first RPC bridge remote for the pi coding agent",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "bun run bridge.ts",
